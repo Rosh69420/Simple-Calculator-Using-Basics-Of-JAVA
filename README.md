@@ -1,2 +1,5 @@
-This is a simple calculator app created in Java using the basics.
-This is just for learning purpose.
+# Simple Calculator
+
+A basic calculator in Java that can perform Addition, Subtraction, Multiplication and Division.
+
+## Features
