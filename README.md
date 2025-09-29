@@ -18,7 +18,7 @@ A basic calculator in Java that can perform Addition, Subtraction, Multiplicatio
 - To open from terminal goto your terminal.
 - Then just write cd <path to your file folder> eg c:\Users\ABC\JavaProjects\Calculator
 - Then compile it using javac <file name> so javac Main.java.
-- Now run using java filename(no .java) so java Main
+- Now run using java filename(dont add .java) so java Main
 
 
 
